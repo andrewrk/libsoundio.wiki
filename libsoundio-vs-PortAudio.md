@@ -14,4 +14,4 @@
  * Ability to connect to multiple backends at once. For example you could have an ALSA device open and a JACK device open at the same time.
 
 ## Benefits of PortAudio over libsoundio:
- * Has a built in sample rate converter.
+ * Has a built in sample rate converter. This feature is out of scope for libsoundio.
