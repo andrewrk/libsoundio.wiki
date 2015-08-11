@@ -14,4 +14,5 @@
  * Ability to connect to multiple backends at once. For example you could have an ALSA device open and a JACK device open at the same time.
 
 ## Benefits of PortAudio over libsoundio:
+ * Supports ASIO backend. The libsoundio project believes that WASAPI is a suitable replacement for ASIO.
  * Has a built in sample rate converter. This feature is out of scope for libsoundio.
