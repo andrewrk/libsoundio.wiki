@@ -2,6 +2,7 @@
  * Supports PulseAudio backend.
  * Supports Dummy backend, guaranteed to work even if computer has no sound card.
  * Does not support deprecated backends such as OSS, DirectSound, asihpi, wdmks, wmme.
+ * Supports channel layouts (also known as channel maps), important for surround sound applications.
  * Callback function provides `frame_count_min` and `frame_count_max` to optimally leverage fixed-buffer backends such as JACK and CoreAudio, as well as flexible buffer backends such as ALSA and PulseAudio.
  * Errors are communicated via meaningful return codes, not logging to stdio.
  * Exposes extra API that is only available on some backends. For example you
