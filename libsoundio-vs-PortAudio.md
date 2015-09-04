@@ -16,5 +16,4 @@
 
 ## Benefits of PortAudio over libsoundio:
  * Supports ASIO backend. The libsoundio project believes that WASAPI is a suitable replacement for ASIO.
- * Has a built in sample rate converter. This feature is out of scope for libsoundio.
  * Supports older versions of Windows than Windows 7.
