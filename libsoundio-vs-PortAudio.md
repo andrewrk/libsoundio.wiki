@@ -1,7 +1,7 @@
 ## Benefits of libsoundio over PortAudio:
  * Supports PulseAudio backend.
  * Supports Dummy backend, guaranteed to work even if computer has no sound card.
- * Supports channel layouts (also known as channel maps), important for surround sound applications.
+ * Built-in support for channel layouts. PortAudio supports channel layouts on some backends with platform-specific extensions.
  * Exposes both device id and friendly name. id you could save in a config file because it persists between devices becoming plugged and unplugged, while friendly name is suitable for exposing to users.
  * Callback function provides `frame_count_min` and `frame_count_max` to optimally leverage fixed-buffer backends such as JACK and CoreAudio, as well as flexible buffer backends such as ALSA and PulseAudio.
  * Errors are never dumped to stdio.
@@ -15,4 +15,4 @@
  * Supports ASIO backend. The libsoundio project (currently) believes that WASAPI is a suitable replacement for ASIO.
  * Supports OSS, asihpi, DirectSound, wdmks, wmme
  * Supports older versions of Windows than Windows 7.
- * Ability to open an output stream simultaneously for input and output.
+ * Ability to open a stream simultaneously for input and output.
