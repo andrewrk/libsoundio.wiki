@@ -14,6 +14,6 @@
 ## Benefits of PortAudio over libsoundio:
  * Supports ASIO backend. The libsoundio project (currently) believes that WASAPI is a suitable replacement for ASIO.
  * Supports DirectSound. Note that on Windows Vista and higher, DirectSound is an API wrapper that uses WASAPI under the hood.
- * Supports OSS, asihpi, wdmks, wmme
+ * Supports OSS, asihpi, wdmks, wmme. You are invited to [file an issue](https://github.com/andrewrk/libsoundio/issues/new) if support for one of these backends would be beneficial to your use case.
  * Supports older versions of Windows than Windows 7.
  * Ability to open a stream simultaneously for input and output.
