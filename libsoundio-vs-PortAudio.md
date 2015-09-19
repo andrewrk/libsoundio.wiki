@@ -10,10 +10,12 @@
  * Ability to monitor devices and get an event when available devices change.
  * Ability to get an event when the backend is disconnected, for example when the JACK server or PulseAudio server shuts down.
  * In the documentation, every function that can return an error documents what error codes it can possibly return.
+ * Written by a [single person](http://andrewkelley.me/) who has carefully read the documentation for every audio backend and understands the purpose of every line of code.
 
 ## Benefits of PortAudio over libsoundio:
- * Supports ASIO backend. The libsoundio project (currently) believes that WASAPI is a suitable replacement for ASIO.
+ * Supports ASIO backend. (See [#23](https://github.com/andrewrk/libsoundio/issues/23))
  * Supports DirectSound. Note that on Windows Vista and higher, DirectSound is an API wrapper that uses WASAPI under the hood.
  * Supports OSS, asihpi, wdmks, wmme. You are invited to [file an issue](https://github.com/andrewrk/libsoundio/issues/new) if support for one of these backends would be beneficial to your use case.
  * Supports older versions of Windows than Windows 7.
- * Ability to open a stream simultaneously for input and output.
+ * Ability to open a stream simultaneously for input and output. (See [#27](https://github.com/andrewrk/libsoundio/issues/27))
+ * Written by [many people](https://gist.github.com/andrewrk/e37054fb3916261a162d); the "hit by a [bus factor](https://en.wikipedia.org/wiki/Bus_factor)" is higher.
