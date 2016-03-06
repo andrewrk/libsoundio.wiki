@@ -5,7 +5,7 @@ Cross-compiling using mingw toolchain on Linux
 
    ```bash
    sudo apt-get install mingw64-x-gcc mingw64-x-pkgconfig
-                      # ^--  or mingw32-x-gcc mingw32-x-pkgconfig, or both
+                       # ^--  or mingw32-x-gcc mingw32-x-pkgconfig, or both
    ```
 
 ### Windows Prerequisites
@@ -21,7 +21,7 @@ Compiling directly on windows using the msys2 POSIX style build environment
 
    ```bash
    pacman -Su; pacman -S mingw-w64-x86_64-gcc
-                       # ^--  or mingw-w64-i686-gcc, or both
+                        # ^--  or mingw-w64-i686-gcc, or both
    ```
 
  4. Add required packages, and some useful packages:
@@ -29,7 +29,7 @@ Compiling directly on windows using the msys2 POSIX style build environment
    ```bash
    pacman -S  make cmake pkgconfig
    pacman -S  p7zip gzip tar wget vim
-            # ^-- optional, may come in handy :)
+             # ^-- optional, may come in handy :)
    ```
 
  5. Important: Close out `msys2` console and fire up the newly installed `Mingw64` console launcher.
