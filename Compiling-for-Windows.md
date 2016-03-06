@@ -1,6 +1,6 @@
+### Linux Prerequisites
 Cross-compiling using mingw toolchain on Linux
 
-### Linux Prerequisites
  1. Fetch `mingw64` (... or `mingw32`, the two can co-exist; adjust as needed.)
 
    ```bash
@@ -9,6 +9,8 @@ Cross-compiling using mingw toolchain on Linux
    ```
 
 ### Windows Prerequisites
+Compiling directly on windows using the msys2 POSIX style build environment
+
  1. Fetch [`msys2` installer](https://msys2.github.io/)
  2. Update msys2
 
@@ -55,7 +57,7 @@ Cross-compiling using mingw toolchain on Linux
    make install
    ```
 
- 3. The build output will show the location of the `.dll` files, `.exe` files, etc.
+ 3. The build will install `lib/*.dll` files, `bin/*.exe` as you'd expect on a Linux environment which can be used in a Windows application.
 
 ### Debug
 
