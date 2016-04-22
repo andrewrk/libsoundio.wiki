@@ -16,7 +16,7 @@
  * No bloat. Does one thing and does it well.
 
 ## Benefits of JUCE over libsoundio:
- * Supports ASIO backend. The libsoundio project believes that WASAPI is a suitable replacement for ASIO.
+ * Supports ASIO backend. See [#23](https://github.com/andrewrk/libsoundio/issues/23).
  * Supports iOS and Android.
  * Does more than just audio I/O, for example it has UI and codec APIs.
  * Supports older versions of Windows than Windows 7.
