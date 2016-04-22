@@ -1,6 +1,5 @@
 ## Benefits of libsoundio over SDL2:
  * Exposes backend support; API can choose which backends to connect to.
- * Supports PulseAudio backend.
  * Supports listing devices and choosing one.
  * Supports capture devices.
  * Supports channel layouts (also known as channel maps), important for surround sound applications.
