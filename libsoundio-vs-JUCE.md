@@ -8,7 +8,6 @@
  * Exposes extra API that is only available on some backends. For example you
    can provide application name and stream names which is used by JACK and
    PulseAudio.
- * Ability to monitor devices and get an event when available devices change.
  * Ability to get an event when the backend is disconnected, for example when the JACK server or PulseAudio server shuts down.
  * Ability to connect to multiple backends at once. For example you could have an ALSA device open and a JACK device open at the same time.
  * Ability to open devices in raw mode.
