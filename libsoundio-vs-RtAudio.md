@@ -1,6 +1,5 @@
 ## Benefits of libsoundio over RtAudio:
  * C library, not C++.
- * Supports PulseAudio backend.
  * Supports channel layouts (also known as channel maps), important for surround sound applications.
  * Exposes both device id and friendly name. id you could save in a config file because it persists between devices becoming plugged and unplugged, while friendly name is suitable for exposing to users.
  * Callback function provides `frame_count_min` and `frame_count_max` to optimally leverage fixed-buffer backends such as JACK and CoreAudio, as well as flexible buffer backends such as ALSA and PulseAudio.
