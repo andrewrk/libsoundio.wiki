@@ -10,7 +10,6 @@
    PulseAudio.
  * Ability to get an event when the backend is disconnected, for example when the JACK server or PulseAudio server shuts down.
  * Ability to connect to multiple backends at once. For example you could have an ALSA device open and a JACK device open at the same time.
- * Ability to open devices in raw mode.
  * C library, does not have complicated class hierarchies or depend on libstdc++.
  * No bloat. Does one thing and does it well.
 
