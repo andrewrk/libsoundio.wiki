@@ -1,4 +1,5 @@
 ## Benefits of libsoundio over RtAudio:
+ * C library, not C++.
  * Supports channel layouts (also known as channel maps), important for surround sound applications.
  * Exposes both device id and friendly name. id you could save in a config file because it persists between devices becoming plugged and unplugged, while friendly name is suitable for exposing to users.
  * Callback function provides `frame_count_min` and `frame_count_max` to optimally leverage fixed-buffer backends such as JACK and CoreAudio, as well as flexible buffer backends such as ALSA and PulseAudio.
@@ -11,6 +12,5 @@
  * Does not have code for deprecated backends such as OSS, DirectSound.
 
 ## Benefits of RtAudio over libsoundio:
- * C++ library, not C.
  * Supports ASIO backend. The libsoundio project believes that WASAPI is a suitable replacement for ASIO.
  * Supports older versions of Windows than Windows 7.
